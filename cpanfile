@@ -1,7 +1,7 @@
 requires 'Exporter';
 requires 'XSLoader';
 requires 'parent';
-requires 'perl', '5.008008';
+requires 'perl', '5.024';
 
 on configure => sub {
     requires 'Devel::PPPort', '3.20';

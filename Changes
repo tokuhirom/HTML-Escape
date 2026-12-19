@@ -2,6 +2,9 @@ Revision history for Perl extension HTML::Escape
 
 {{$NEXT}}
 
+    - Require perl 5.24 or later, the oldest version the Perl toolchain supports.
+    - Test on GitHub Actions (perl 5.44, 5.42 and 5.24) instead of Travis CI.
+
 1.11 2021-09-27T04:11:20Z
 
     commit 239b88f865305b59f7d193f0431fcd5c03df3dd3

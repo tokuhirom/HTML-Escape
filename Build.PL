@@ -25,7 +25,7 @@ my %args = (
         'Exporter' => '0',
         'XSLoader' => '0',
         'parent' => '0',
-        'perl' => '5.008008',
+        'perl' => '5.024',
     },
 
     recommends => {
