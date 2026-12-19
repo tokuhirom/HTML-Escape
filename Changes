@@ -7,6 +7,7 @@ Revision history for Perl extension HTML::Escape
     - Remove unused build prerequisites (Module::Build::Pluggable::PPPort,
       Devel::PPPort, Test::Requires) and list Test::More as a test prerequisite.
       (haarg, #9)
+    - Declare Module::Build as a configure prerequisite in cpanfile.
 
 1.11 2021-09-27T04:11:20Z
 
