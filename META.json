@@ -4,13 +4,13 @@
       "Goro Fuji"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "Minilla/v3.1.12, CPAN::Meta::Converter version 2.150010",
+   "generated_by" : "Minilla/v3.3.2",
    "license" : [
       "perl_5"
    ],
    "meta-spec" : {
       "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
-      "version" : 2
+      "version" : "2"
    },
    "name" : "HTML-Escape",
    "no_index" : {
@@ -67,18 +67,20 @@
       "homepage" : "https://github.com/tokuhirom/HTML-Escape",
       "repository" : {
          "type" : "git",
-         "url" : "git://github.com/tokuhirom/HTML-Escape.git",
+         "url" : "https://github.com/tokuhirom/HTML-Escape.git",
          "web" : "https://github.com/tokuhirom/HTML-Escape"
       }
    },
-   "version" : "1.11",
+   "version" : "1.12",
    "x_contributors" : [
       "Aaron Crane <arc@cpan.org>",
+      "Claude <noreply@anthropic.com>",
       "Fuji, Goro <fuji.goro@dena.jp>",
+      "Graham Knop <haarg@haarg.org>",
       "Harald Jörg <haj@posteo.de>",
       "Shlomi Fish <shlomif@shlomifish.org>",
       "Tokuhiro Matsuno <tokuhirom@gmail.com>"
    ],
-   "x_serialization_backend" : "JSON::PP version 4.02",
+   "x_serialization_backend" : "JSON::PP version 4.16",
    "x_static_install" : 0
 }
